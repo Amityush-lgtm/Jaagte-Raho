@@ -8,4 +8,4 @@ This repo is **Jaagte Raho**, a hackathon project (Night Shift Hackathon, deadli
 4. Do not modify `target/src/**` in place and do not weaken the guardrails in PLAN.md §9.
 5. Log decisions in `docs/DECISIONS.md`. Keep the README honest and list every AI tool used.
 
-Current status (2026-12-18): T1 done (target app + baseline 41.5%). T2 local prep done (Sonar config + CI workflow), needs the GitHub repo + SonarQube Cloud project. T0 partly done (Omega smoke-tested). Phase B not started.
+Current status (2026-12-18): T1 done (target app + baseline 41.5%). T2 done (public repo + SonarQube Cloud gate green on main). T0 partly done (Omega smoke-tested). Phase B not started.

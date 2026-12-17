@@ -306,7 +306,7 @@ Legend: `[ ]` todo · `[~]` partly done · `[x]` done. "AC" = acceptance criteri
 - **T1 `[x]` Target app** (deps: none; can parallel T0)
   - Done 2026-12-18: all modules, 26 weak tests (<1 s), coverage ~91% lines, baseline 41.5% with 95 survivors incl. the landmine. TypeScript pinned to 6.x (TS 7 breaks Stryker; see VERIFIED V8).
   - **AC:** `npm test` passes in **< 5 s**; line coverage ≥ 80%; `npm run mutate` baseline between **40–60%** with ≥ 30 surviving mutants incl. the landmine; baseline JSON saved to `reports/mutation-before.json`.
-- **T2 `[~]` Public repo + Sonar** (deps: T1) — local prep done: `sonar-project.properties` (placeholders), `.github/workflows/sonar.yml`, `docs/SETUP.md`. Remaining: create GitHub repo, push, connect SonarQube Cloud, gate green.
+- **T2 `[x]` Public repo + Sonar** (deps: T1) — done 2026-12-18: https://github.com/Amityush-lgtm/Jaagte-Raho · SonarQube Cloud `Amityush-lgtm_Jaagte-Raho`, gate **OK** on `main` (coverage 86.6%, 0 bugs/smells/vulns). CI analysis via GitHub Actions; Automatic Analysis off.
   - Create public GitHub repo (**commit history must start Dec 17+**), push; create SonarQube Cloud project; `sonar-project.properties`; GitHub Action scan on push/PR; configure exclusions (state/, reports/, dashboard static if needed).
   - **AC:** gate **passes on `main`** (coverage-on-new-code, duplication, reliability/security ratings). Project key recorded in `docs/SETUP.md`.
 
