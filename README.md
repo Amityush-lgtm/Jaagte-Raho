@@ -54,5 +54,5 @@ scripts/     plug-test, trial run (planned)
 - **Claude Code** (Anthropic, Claude Opus 5.5): repo scaffolding, target app, and weak test suite (Phase A)
 
 ## Links
-- SonarQube Cloud project: _TBD_
+- SonarQube Cloud project: https://sonarcloud.io/project/overview?id=Amityush-lgtm_Jaagte-Raho
 - Demo video: _TBD_

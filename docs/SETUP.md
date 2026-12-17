@@ -23,6 +23,6 @@ npm run baseline    # Stryker → ../reports/mutation-before.json (~41.5%)
 5. Push to `main`; the `Tests & SonarQube Cloud` workflow runs the tests with coverage and scans.
 
 Record here once done:
-- Organization: _TBD_
-- Project key: _TBD_
-- Project URL: _TBD_
+- Organization: `amityush-lgtm`
+- Project key: `Amityush-lgtm_Jaagte-Raho`
+- Project URL: https://sonarcloud.io/project/overview?id=Amityush-lgtm_Jaagte-Raho
