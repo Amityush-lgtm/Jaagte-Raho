@@ -1,0 +1,22 @@
+{
+  "name": "cart-engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Demo target for Jaagte Raho: a small cart & pricing engine (integer cents) with deliberately weak tests.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "mutate": "stryker run",
+    "baseline": "stryker run && node scripts/save-baseline.mjs"
+  },
+  "devDependencies": {
+    "@stryker-mutator/core": "^10.1.1",
+    "@stryker-mutator/typescript-checker": "^10.1.1",
+    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
